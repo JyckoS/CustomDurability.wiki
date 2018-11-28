@@ -2,16 +2,16 @@ Welcome to the CustomDurability wiki!
 
 Here is where you can find anything related to the CustomDurability plugin.
 
-**OVERVIEW**
+# **OVERVIEW**
 
 CustomDurability is a plugin that allows players to use CustomDurability on their tools. 
 You can set up to infinite of durabilities and anything you want.
 
-**HOW IT WORKS**
+## **HOW IT WORKS**
 
 We used NBT to save data between items. Meaning, we don't use database.
 
-**MAGIC ANVIL**
+### **MAGIC ANVIL**
 
 Magic Anvil is basically an Anvil, but for Custom Durability item.
 This does not cost any level, xp, or money, or anything. Just repair.
@@ -23,7 +23,7 @@ To use magic anvil, you first need to:
 4. Click the Anvil Button.
 5. Your item should now be repaired. If it doesn't, well your item is already repaired or your material is wrong.
 
-**Repair Sign**
+### **Repair Sign**
 
 Instead of just Magic Anvil. You can also use Repair Signs.
 
