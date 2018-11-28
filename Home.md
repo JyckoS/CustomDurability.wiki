@@ -9,7 +9,7 @@ You can set up to infinite of durabilities and anything you want.
 
 ## **HOW IT WORKS**
 
-We used NBT to save data between items. Meaning, we don't use database.
+We use NBT to save data between items. Meaning, we don't use database.
 
 ### **MAGIC ANVIL**
 
