@@ -7,7 +7,10 @@ Here is where you can find anything related to the CustomDurability plugin.
 CustomDurability is a plugin that allows players to use CustomDurability on their tools. 
 You can set up to infinite of durabilities and anything you want.
 
-## **HOW IT WORKS**
+## SOFT-DEPENDS
+There is only 1 Soft-Depend atm, it's Vault. Required if you want to make a repair sign with the cost of your currency.
+
+### **HOW IT WORKS**
 
 We use NBT to save data between items. Meaning, we don't use database.
 
